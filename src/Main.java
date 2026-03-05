@@ -17,7 +17,7 @@ public class Main {
         urun_adi = klavye.nextLine();
 
         System.out.print("Ürün adedi girer misiniz: ");
-        // int olduğu için nextInt() kullanıldı
+        
         urun_adedi = klavye.nextInt();
 
         System.out.print("Ürün birim fiyatını girer misiniz: ");
